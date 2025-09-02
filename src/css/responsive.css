@@ -1,0 +1,29 @@
+@media(max-width: 450px) {
+
+    .card {
+        width: 327px;
+        height: 450px;
+        border-radius: 20px;
+    }
+
+    .title {
+        font-size: 12px;
+    }
+
+    .info {
+        font-size: 12px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .description {
+        font-size: 14px;
+    }
+
+    .imagem {
+        width: 279px;
+        height: 166px;
+    }
+}
